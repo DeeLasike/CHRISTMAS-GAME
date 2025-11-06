@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Christmas Tree Decorator Game</title>
+	<style>
+		body {
+			background: #1a1a2e;
+			color: #fff;
+			font-family: 'Segoe UI', sans-serif;
+			text-align: center;
+			margin: 0;
+			padding: 0;
+		}
+		#treeCanvas {
+			display: block;
+			margin: 30px auto 0 auto;
+			border: 4px solid #fff;
+			border-radius: 16px;
+			box-shadow: 0 0 20px #fff8, 0 0 60px #0ff4;
+			background: linear-gradient(to bottom, #003300 0%, #66cc99 100%);
+		}
+		.instructions {
+			margin-top: 10px;
+			font-size: 1.1em;
+		}
+	</style>
+</head>
+<body>
+	<h1>🎄 Decorate the Christmas Tree! 🎄</h1>
+	<div class="instructions">
+		Drag and drop ornaments and the star onto the tree.<br>
+		Make your tree as festive as you like!
+	</div>
+	<canvas id="treeCanvas" width="480" height="640"></canvas>
+	<script src="tree-decorator.js"></script>
+</body>
+</html>
